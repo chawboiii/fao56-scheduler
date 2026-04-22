@@ -1,0 +1,1 @@
+{ "type": "module", "name": "fao56-scheduler", "description": "FAO-56 Penman-Monteith reference ET and Mediterranean irrigation scheduler", "license": "MIT" }
