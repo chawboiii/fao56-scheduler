@@ -12,7 +12,7 @@ dependencies, works offline after first load.
 
 <!-- Screenshot placeholder -->
 
-  <img src="docs/screenshot.png" alt="Scheduler interface" width="820">
+  <img src="screenshot.png" alt="Scheduler interface" width="820">
 
 
 ---
