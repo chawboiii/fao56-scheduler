@@ -10,10 +10,10 @@ presets.
 **Live demo:** [open `index.html`](./index.html) — no build step, no
 dependencies, works offline after first load.
 
-<!-- Screenshot placeholder: add your own after deployment -->
-<!--
+<!-- Screenshot placeholder -->
+
   <img src="docs/screenshot.png" alt="Scheduler interface" width="820">
--->
+
 
 ---
 
